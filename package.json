@@ -32,7 +32,7 @@
     "devvit": "0.15.0",
     "esbuild": "0.28.2",
     "miniflare": "5.20261019.2-beta",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "wrangler": "4.152.0"
   },
   "overrides": {
